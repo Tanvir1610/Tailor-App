@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#B76E79">
+    <meta name="description" content="Krishna Ladies Tailor - Where Tradition Meets Modern Design. Expert tailoring services for chaniya choli, designer blouses, and custom dresses.">
+    <link rel="icon" type="image/png" href="images/ICON.png">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="images/ICON.png">
+    <title>Krishna Ladies Tailor - Expert Tailoring Services</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- <style>
+        
+    </style> -->
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="header-content">
+            <div class="logo-section" onclick="navigateTo('home')">
+                <img src="images/ICON.png" alt="Krishna Ladies Tailor" class="logo-img">
+                <div class="logo-text">
+                    <h1>Krishna Ladies Tailor</h1>
+                    <p>Where Tradition Meets Modern Design</p>
+                </div>
+            </div>
+
+            <nav id="desktopNav">
+                <a class="nav-link active" onclick="navigateTo('home')">Home</a>
+                <a class="nav-link" onclick="navigateTo('services')">Services</a>
+                <a class="nav-link" onclick="navigateTo('gallery')">Gallery</a>
+                <a class="nav-link" onclick="navigateTo('reviews')">Reviews</a>
+                <a class="nav-link" onclick="navigateTo('contact')">Contact</a>
+                <button class="btn-primary" onclick="navigateTo('login')" id="loginBtn">Login</button>
+                <button class="btn-primary hidden" onclick="navigateTo('dashboard')" id="dashboardBtn">Dashboard</button>
+                <button class="btn-secondary hidden" onclick="logout()" id="logoutBtn">Logout</button>
+            </nav>
+
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+        </div>
+
+        <div class="mobile-nav" id="mobileNav">
+            <a class="nav-link" onclick="navigateTo('home')">Home</a>
+            <a class="nav-link" onclick="navigateTo('services')">Services</a>
+            <a class="nav-link" onclick="navigateTo('gallery')">Gallery</a>
+            <a class="nav-link" onclick="navigateTo('reviews')">Reviews</a>
+            <a class="nav-link" onclick="navigateTo('contact')">Contact</a>
+            <button class="btn-primary" onclick="navigateTo('login')" id="mobileLoginBtn">Login</button>
+            <button class="btn-primary hidden" onclick="navigateTo('dashboard')" id="mobileDashboardBtn">Dashboard</button>
+            <button class="btn-secondary hidden" onclick="logout()" id="mobileLogoutBtn">Logout</button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="mainContent"></main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+                        <img src="images/ICON.png" alt="Krishna Ladies Tailor" style="height: 48px; width: 48px; object-fit: contain;">
+                        <h3 style="font-size: 1.25rem; color: var(--rose-gold);">Krishna Ladies Tailor</h3>
+                    </div>
+                    <p style="color: #6b7280; font-size: 0.875rem;">
+                        Crafting elegant designs with traditional craftsmanship and modern aesthetics.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 style="font-weight: 600; color: var(--rose-gold); margin-bottom: 1rem;">Contact Us</h4>
+                    <div style="display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.875rem; color: #6b7280;">
+                        <div>📞 +91 98765 43210</div>
+                        <div>✉️ krishnatailor@gmail.com</div>
+                        <div>📍 Shop No. 12, Fashion Street, Mumbai</div>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 style="font-weight: 600; color: var(--rose-gold); margin-bottom: 1rem;">Follow Us</h4>
+                    <div style="margin-top: 1.5rem;">
+                        <p style="font-size: 0.75rem; color: #9ca3af;">Open: Mon - Sat</p>
+                        <p style="font-size: 0.75rem; color: #9ca3af;">10:00 AM - 8:00 PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p style="font-size: 0.875rem;">&copy; 2025 Krishna Ladies Tailor. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
